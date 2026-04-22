@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>摄像头授权 - Camera Fist Drag</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: system-ui, Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      .card {
+        max-width: 420px;
+        background: rgba(15, 23, 42, 0.95);
+        border: 1px solid #334155;
+        border-radius: 12px;
+        padding: 28px;
+      }
+      h1 {
+        margin: 0 0 12px;
+        font-size: 20px;
+      }
+      p {
+        margin: 0 0 20px;
+        color: #94a3b8;
+        line-height: 1.55;
+        font-size: 14px;
+      }
+      button {
+        width: 100%;
+        border: none;
+        border-radius: 10px;
+        padding: 14px 16px;
+        font-size: 14px;
+        cursor: pointer;
+        background: #2563eb;
+        color: #fff;
+      }
+      button:hover {
+        background: #1d4ed8;
+      }
+      #msg {
+        margin-top: 16px;
+        font-size: 13px;
+        color: #86efac;
+        min-height: 1.5em;
+      }
+      #msg.err {
+        color: #fca5a5;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>为扩展授权摄像头</h1>
+      <p>
+        扩展弹窗（popup）在请求摄像头时会被系统关闭，导致无法弹出「允许」提示。请在本页点击按钮完成授权（仅首次或你重置权限后需要）。
+      </p>
+      <button type="button" id="grantBtn">点击此处请求摄像头权限</button>
+      <div id="msg" aria-live="polite"></div>
+    </main>
+    <script src="camera-grant.js"></script>
+  </body>
+</html>

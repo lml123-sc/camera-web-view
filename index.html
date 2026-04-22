@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>握拳拖拽控制台</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+
+      .container {
+        width: 416px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+
+      h1 {
+        margin-top: 0;
+        font-size: 28px;
+      }
+
+      p {
+        color: #cbd5e1;
+      }
+
+      .toolbar {
+        margin-top: 16px;
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+
+      button {
+        border: none;
+        border-radius: 8px;
+        padding: 10px 14px;
+        font-size: 14px;
+        cursor: pointer;
+      }
+
+      .primary {
+        background: #2563eb;
+        color: #fff;
+      }
+
+      .danger {
+        background: #dc2626;
+        color: #fff;
+      }
+
+      .secondary {
+        background: #334155;
+        color: #e2e8f0;
+      }
+
+      #status {
+        margin-top: 12px;
+        min-height: 22px;
+        font-size: 14px;
+      }
+
+      #gestureStatus {
+        margin-top: 6px;
+        min-height: 20px;
+        font-size: 13px;
+        color: #93c5fd;
+      }
+
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <h1>握拳拖拽当前网页</h1>
+      <p>
+        点击开启后，手部线条会显示在网页右上角；关闭 popup 后也会继续运行。
+        首次使用会在新标签页完成摄像头授权（扩展弹窗内无法稳定弹出系统权限框）。
+      </p>
+
+      <div class="toolbar">
+        <button id="startBtn" class="primary">开启摄像头</button>
+        <button id="stopBtn" class="danger">关闭摄像头</button>
+        <button type="button" id="grantPageBtn" class="secondary">打开摄像头授权页</button>
+      </div>
+
+      <div id="status"></div>
+      <div id="gestureStatus">手势识别未启动。</div>
+    </main>
+
+    <script type="module" src="./popup.js"></script>
+  </body>
+</html>

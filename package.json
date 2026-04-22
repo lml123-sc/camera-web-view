@@ -1,0 +1,16 @@
+{
+  "name": "camera-web-view",
+  "version": "1.0.0",
+  "description": "这是一个纯前端的小项目，用于在网页中展示电脑摄像头实时画面。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.34"
+  }
+}

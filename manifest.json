@@ -15,7 +15,20 @@
   "content_scripts": [
     {
       "matches": ["<all_urls>"],
-      "js": ["content.js"],
+      "js": [
+        "content/constants.js",
+        "content/state.js",
+        "content/runtime.js",
+        "content/overlay.js",
+        "content/worker-events.js",
+        "content/geometry.js",
+        "content/click.js",
+        "content/scroll.js",
+        "content/drag.js",
+        "content/interaction.js",
+        "content/lifecycle.js",
+        "content/messages.js"
+      ],
       "run_at": "document_idle"
     }
   ],

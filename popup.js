@@ -40,7 +40,20 @@ async function trySendCommand(tabId, command) {
 async function ensureContentScript(tabId) {
   await chrome.scripting.executeScript({
     target: { tabId },
-    files: ["content.js"],
+    files: [
+      "content/constants.js",
+      "content/state.js",
+      "content/runtime.js",
+      "content/overlay.js",
+      "content/worker-events.js",
+      "content/geometry.js",
+      "content/click.js",
+      "content/scroll.js",
+      "content/drag.js",
+      "content/interaction.js",
+      "content/lifecycle.js",
+      "content/messages.js",
+    ],
   });
 }
 
